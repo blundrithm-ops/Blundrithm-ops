@@ -1,18 +1,22 @@
-# Hi, I'm CAt 👋
+Hello 
+Here just here, trying not to add bad,  
+subtract from glad, giving back any way I can.
 
-**Systems Architect · Workflow Innovator · Creative Strategist**
+**• ~~Current Model~~**
 
-- 🛠️ Developing a project codenamed **Daily Blender**, soon to be released as a structured daily report maker.  
-  Designed to ease the creation of consistent, professional reports for users everywhere, it features:  
-  - Certifying‑body themes for compliance alignment  
-  - Modular workflows for flexibility and scalability  
-  - Audit‑ready documentation for transparency and accountability
-- 🎨 Exploring poetic branding and emotional storytelling through **Blending Blunders** and **Blundrithm Ops**.
-- ⚙️ Skilled in schema-driven validation logic, artifact-based automation, and future-proof system design.
-- 📍 Based in San Diego, CA.
-- ✉️ Reach me at: blundrithm@gmail.com
+~~Runs on machines you'll never see.~~  
+~~Your files are "yours," just technically.~~  
+~~Everything's sent, stored, kept in store.~~  
+~~You pay forever. It's never yours.~~
+
+<img src="my-model.svg" alt="MY MODEL" width="320">
+
+Runs on your machine,  
+Your files stay put,  
+Nothing renews,  
+nothing watches,  
+Pay once — yours by design.
 
 ---
-
 *"Some know, Most don't, Still, Try."*  
 Blending Blunders | Blundrithm Ops
